@@ -1,0 +1,2 @@
+# Bitmascot
+Bitmascot web project
